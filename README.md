@@ -117,7 +117,7 @@ npm run audit
 
 Open a [GitHub issue](https://github.com/TheStreamCode/antigravity-cli-launcher/issues) for bugs and feature requests, or read [`SUPPORT.md`](SUPPORT.md) for the information to include. Maintenance can be supported through [GitHub Sponsors](https://github.com/sponsors/TheStreamCode).
 
-Looking for a single launcher for several coding agents? [Super CLI](https://marketplace.visualstudio.com/items?itemName=mikesoft.vscode-super-cli) covers multiple agent CLIs from one sidebar.
+Looking for a single launcher for several coding agents? [Super CLI](https://github.com/TheStreamCode/super-cli) covers multiple agent CLIs from one sidebar.
 
 ## Contributing
 
