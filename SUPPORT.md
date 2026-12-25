@@ -11,7 +11,7 @@ Please include:
 - Whether `agy` works in a regular VS Code integrated terminal
 - Relevant terminal output, without secrets or authentication tokens
 
-For non-public support questions, contact the maintainer at `info@mikesoft.it` or through [mikesoft.it](https://mikesoft.it).
+For non-public support questions, contact the maintainer at `michael@mikesoft.it` or through [mikesoft.it](https://mikesoft.it).
 
 Report security vulnerabilities through the private process described in `SECURITY.md`, not through Issues or support requests.
 

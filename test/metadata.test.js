@@ -148,7 +148,9 @@ test('legal and support documents are present and do not overclaim affiliation',
   assert.match(trademarks, /This project is not affiliated with, endorsed by, sponsored by, or approved by Google/i);
   assert.match(trademarks, /All product names, logos, brands, and trademarks are property of their respective owners/i);
   assert.match(support, /GitHub Issues/);
-  assert.match(support, /info@mikesoft\.it/);
+  assert.match(support, /michael@mikesoft\.it/);
+  assert.match(security, /michael@mikesoft\.it/);
+  assert.equal(readText('.github/CODEOWNERS').trim(), '* @TheStreamCode');
   assert.match(security, /Please do not report security vulnerabilities through public GitHub issues/i);
   assert.match(security, /does not download or execute installer content/i);
   assert.match(license, /MIT License/);
@@ -244,8 +246,12 @@ test('changelog documents the initial release scope', () => {
   const changelog = readText('CHANGELOG.md');
 
   assert.match(changelog, /^# Changelog$/m);
-  assert.match(changelog, /## 0\.1\.0/);
+  assert.match(changelog, /Keep a Changelog/);
+  assert.match(changelog, /## \[0\.1\.0\] - 2026-05-25/);
+  assert.match(changelog, /\[0\.1\.11\]: https:\/\//);
+  assert.doesNotMatch(changelog, /^## \[\d+\.\d+\.\d+\]$/m, 'every version heading carries a date');
   assert.match(changelog, /Added Antigravity CLI launcher command/);
   assert.match(changelog, /Added consent-based guided install flow/);
-  assert.match(changelog, /Added legal, support, security, and trademark documentation/);
+  assert.match(changelog, /Added legal, support, security and trademark documentation/);
+  assert.doesNotMatch(changelog, /GitHub repository presentation|social preview/i);
 });
