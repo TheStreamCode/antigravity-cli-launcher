@@ -8,7 +8,7 @@ Security fixes are provided for the latest published release. Upgrade to the lat
 
 Please do not report security vulnerabilities through public GitHub issues. Use [GitHub private vulnerability reporting](https://github.com/TheStreamCode/antigravity-cli-launcher/security/advisories/new) whenever possible so maintainers can discuss and remediate the report confidentially.
 
-If GitHub private reporting is unavailable, send the report to `info@mikesoft.it` with enough detail to reproduce the issue. Avoid including secrets, tokens, private repository contents, or personal data unless strictly necessary.
+If GitHub private reporting is unavailable, send the report to `michael@mikesoft.it` with enough detail to reproduce the issue. Avoid including secrets, tokens, private repository contents, or personal data unless strictly necessary.
 
 Include the affected extension version, editor version, operating system, reproduction steps, impact, and any suggested mitigation. The maintainer will coordinate disclosure after a fix or mitigation is available.
 
